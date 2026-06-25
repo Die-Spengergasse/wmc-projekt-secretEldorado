@@ -38,6 +38,8 @@ input[type="color"] {
 #header {
     font-size: 3em;
     color: rgb(131, 0, 254);
+    border: none;
+    background-color: rgb(218, 151, 224);
 }
 
 #input-item,
@@ -49,6 +51,7 @@ input[type="color"] {
 
 .ranking {
     display: flex;
+    position: relative;
     gap: 5px;
     flex-direction: column;
     border: solid rgb(0, 0, 0) 10px;
@@ -57,7 +60,10 @@ input[type="color"] {
 }
 
 .ranking-empty::before {
-    content: "hat keinen Ranking"
+    content: "hat keinen Ranking";
+    position: absolute;
+    top: 10px;
+    left: 42%;
 }
 
 .rank {
@@ -108,11 +114,15 @@ input[type="color"] {
 }
 
 .unused-empty::before {
-    content: "hat keine Items"
+    content: "hat keine Items";
+    position: absolute;
+    top: 10px;
+    left: 43.5%;
 }
 
 .unused-item {
     display: flex;
+    position: relative;
     gap: 2px;
     flex-wrap: wrap;
     border: solid rgb(134, 255, 113) 2px;

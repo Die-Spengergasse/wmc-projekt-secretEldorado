@@ -35,7 +35,7 @@ function loadState() {
         const c = JSON.parse(dataT)
         title.value = c
     } else {
-        localStorage.setItem("title", JSON.stringify(title.value.trim()))
+        localStorageTitle()
     }
 }
 
